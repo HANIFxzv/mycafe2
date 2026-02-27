@@ -5,6 +5,7 @@ import { createBrowserRouter, Router, RouterProvider } from "react-router-dom";
 import App from "./App.jsx";
 import Daftar from "./Daftar.jsx";
 import Dashboard from "./Admin/Dashboard.jsx";
+import Menu from "./Admin/Menu.jsx";
 
 
 
@@ -21,6 +22,11 @@ const router = createBrowserRouter([
     path: "/admin/dashboard",
     element: <Dashboard />,
   },
+  {
+    path: "/admin/menu",
+    element: <Menu />,
+  },
+  
 ]);
 
 createRoot(document.getElementById("root")).render(
